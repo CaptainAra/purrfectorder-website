@@ -432,8 +432,8 @@ footer a:hover { color: var(--cream); }
 </style>
 </head>
 <body>
-<!-- Steam app ID not issued yet: every "Wishlist on Steam" link points at #wishlist.
-     Once the store page exists, replace href="#wishlist" with https://store.steampowered.com/app/APPID/ -->
+<!-- Steam store page: app 5707330. Wishlist links carry UTM tags so Steam shows website traffic separately.
+     UTM report: Steamworks > Marketing > UTM Analytics. -->
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -470,7 +470,7 @@ footer a:hover { color: var(--cream); }
       <a class="opt" href="#levels">Levels</a>
       <a class="opt" href="#demo">Demo</a>
       <a class="opt" href="#presskit">Press kit</a>
-      <a class="btn small" href="#wishlist"><svg aria-hidden="true"><use href="#heart"/></svg>Wishlist</a>
+      <a class="btn small" href="https://store.steampowered.com/app/5707330/Purrfect_Order/?utm_source=website&utm_medium=web&utm_campaign=purrfectorder"><svg aria-hidden="true"><use href="#heart"/></svg>Wishlist</a>
     </nav>
   </div>
 </header>
@@ -487,10 +487,10 @@ footer a:hover { color: var(--cream); }
       <p class="tagline">A cozy first-person game about putting every cat to bed.</p>
       <p class="sub">Each fur colour has its own kind of bed. Find them, scoop them up, carry them over, and watch them curl up and purr.</p>
       <div class="ctas">
-        <a class="btn" href="#wishlist"><svg aria-hidden="true"><use href="#heart"/></svg>Wishlist on Steam</a>
+        <a class="btn" href="https://store.steampowered.com/app/5707330/Purrfect_Order/?utm_source=website&utm_medium=web&utm_campaign=purrfectorder"><svg aria-hidden="true"><use href="#heart"/></svg>Wishlist on Steam</a>
         <a class="btn ghost" href="#levels">See the levels</a>
       </div>
-      <p class="release"><span>Demo at <b>Steam Next Fest · Feb 2027</b></span><span>Full release <b>Spring 2027</b></span><span>PC</span></p>
+      <p class="release"><span>Free demo <b>coming soon</b></span><span>Steam Next Fest <b>June 2027</b></span><span>Full release <b>2027</b></span><span>PC</span></p>
       <figure class="shot" style="margin:1.5rem 0 0">
         <img src="assets/ms-catnip-atrium.jpg" alt="Gameplay screenshot: the marble atrium of the cruise ship MS CATNIP, with a grand piano, a glass staircase and cats wandering around. The counter reads Sorted: 0 / 180." width="1720" height="720">
         <figcaption>MS CATNIP · Sorted: 0 / 180</figcaption>
@@ -622,7 +622,7 @@ footer a:hover { color: var(--cream); }
   <section class="levels" id="levels">
     <div class="wrap">
       <header>
-        <p class="eyebrow">Seven places, 862 cats</p>
+        <p class="eyebrow">Seven places so far, 862 cats</p>
         <h2>Somebody let the cats out</h2>
         <p>From a snowy morning café to a jumbo jet above the clouds, every level has its own little story, its own hiding spots and its own surprises.</p>
       </header>
@@ -665,18 +665,18 @@ footer a:hover { color: var(--cream); }
   <section class="demo" id="demo">
     <div class="wrap">
       <div class="copy">
-        <p class="eyebrow">Steam Next Fest · February 2027</p>
+        <p class="eyebrow">Free demo · Steam Next Fest June 2027</p>
         <h2>Try the demo first</h2>
-        <p>A free demo arrives for Steam Next Fest in February 2027. Play it, put a few dozen cats to bed, and tell us what you think. Your feedback goes straight into the full game.</p>
+        <p>A free demo is coming to Steam, and it will be part of Steam Next Fest in June 2027. Play it, put a few dozen cats to bed, and tell us what you think. Your feedback goes straight into the full game.</p>
         <div class="ctas" style="justify-content:flex-start">
-          <a class="btn" href="#wishlist"><svg aria-hidden="true"><use href="#heart"/></svg>Wishlist to get notified</a>
+          <a class="btn" href="https://store.steampowered.com/app/5707330/Purrfect_Order/?utm_source=website&utm_medium=web&utm_campaign=purrfectorder"><svg aria-hidden="true"><use href="#heart"/></svg>Wishlist to get notified</a>
         </div>
       </div>
-      <div class="ticket" role="img" aria-label="A demo ticket for Steam Next Fest, February 2027, one cat person admitted">
+      <div class="ticket" role="img" aria-label="A demo ticket for Steam Next Fest, June 2027, one cat person admitted">
         <div class="main">
           <span class="line">Kitten's Cross · Platform 1</span>
           <span class="route">Your desk <span>→</span> Next Fest</span>
-          <div class="fine"><span>FEB 2027</span><span>FREE DEMO</span><span>PC</span></div>
+          <div class="fine"><span>JUNE 2027</span><span>FREE DEMO</span><span>PC</span></div>
         </div>
         <div class="stub"><div><b>1</b>cat person<br>admitted</div></div>
       </div>
@@ -691,13 +691,13 @@ footer a:hover { color: var(--cream); }
         <h2>Wishlist on Steam</h2>
         <p>A wishlist tells Steam that people want this game, which helps other cat people find it. You will also get a heads-up the day the demo and the full game go live.</p>
         <div class="ctas" style="justify-content:flex-start">
-          <a class="btn" href="#wishlist" aria-describedby="store-note"><svg aria-hidden="true"><use href="#heart"/></svg>Wishlist on Steam</a>
+          <a class="btn" href="https://store.steampowered.com/app/5707330/Purrfect_Order/?utm_source=website&utm_medium=web&utm_campaign=purrfectorder" aria-describedby="store-note"><svg aria-hidden="true"><use href="#heart"/></svg>Wishlist on Steam</a>
         </div>
-        <p class="note" id="store-note">The Steam store page opens soon.</p>
+        <p class="note" id="store-note">The Steam store page is live. One click on the wishlist button helps a lot.</p>
       </div>
       <div class="dates">
-        <div class="date"><span class="when">Feb 2027</span><div><b>Free demo</b><span>Play it during Steam Next Fest.</span></div></div>
-        <div class="date"><span class="when">Spring 2027</span><div><b>Full release</b><span>Seven levels and every last cat.</span></div></div>
+        <div class="date"><span class="when">June 2027</span><div><b>Free demo</b><span>Play it during Steam Next Fest, June 14 to 21.</span></div></div>
+        <div class="date"><span class="when">2027</span><div><b>Full release</b><span>Twelve levels and every last cat.</span></div></div>
       </div>
     </div>
   </section>
@@ -722,10 +722,10 @@ footer a:hover { color: var(--cream); }
         <p>Share your best cat names, report a bug, or show us pictures of your own cats.</p>
         <!-- Placeholder: add real URLs once the channels exist. -->
         <div class="socials">
-          <a class="chip" href="#community">Discord <small>soon</small></a>
+          <a class="chip" href="https://discord.gg/66FsQcU3xx">Discord</a>
           <a class="chip" href="#community">TikTok <small>soon</small></a>
-          <a class="chip" href="#community">YouTube <small>soon</small></a>
-          <a class="chip" href="#community">X <small>soon</small></a>
+          <a class="chip" href="https://www.youtube.com/@macao_games">YouTube</a>
+          <a class="chip" href="https://x.com/MacaoGames">X</a>
           <a class="chip" href="#community">Bluesky <small>soon</small></a>
         </div>
       </div>
@@ -764,7 +764,7 @@ footer a:hover { color: var(--cream); }
       <ul>
         <li><a href="#gameplay">Gameplay</a></li>
         <li><a href="#levels">Levels</a></li>
-        <li><a href="#wishlist">Wishlist on Steam</a></li>
+        <li><a href="https://store.steampowered.com/app/5707330/Purrfect_Order/?utm_source=website&utm_medium=web&utm_campaign=purrfectorder">Wishlist on Steam</a></li>
       </ul>
     </div>
     <div>
